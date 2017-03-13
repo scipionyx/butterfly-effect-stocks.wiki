@@ -1,5 +1,3 @@
-Welcome to the butterfly-effect-stocks wiki!
-
 # Create Environment
 
 # Rancher - Master
